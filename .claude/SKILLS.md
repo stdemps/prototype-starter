@@ -21,6 +21,8 @@ type the command, and ignore the rest until you need it.
 | Is this buildable? What's the risk? | `/engineer` |
 | Is this worth building at all? | `/executive` |
 | How do I validate this with users? | `/user-researcher` |
+| Am I asking interview questions that get honest answers? | `/mom-test` |
+| What do people really need this to do for them? | `/jobs-to-be-done` |
 | Turn my rough idea into a PRD | `/pm-generate-prd` |
 | My PRD is vague — interrogate it | `/pm-clarify-prd` |
 | What do all the roles think of this PRD? | `/prd-review` |
@@ -49,6 +51,7 @@ type the command, and ignore the rest until you need it.
 |---|---|
 | Check my branch before I raise a PR | `/preflight` |
 | Can people with disabilities use this? | `/a11y-audit` |
+| Where will a first-time user get stuck? | `/ux-walkthrough` |
 | Review this from a designer's eye | `/designer-review` |
 | Review this from an engineer's eye | `/engineer-review` |
 
@@ -73,7 +76,7 @@ when you are starting something by hand.
 | `tasks/lessons.md` | What went wrong and the rule that prevents it | — |
 | `CURRENT-WORK.md` | What you are building now, and why | — |
 
-**The usual path:** talk to people → `docs/research/` → `/pm-generate-prd` →
+**The usual path:** talk to people (`/mom-test`) → `docs/research/` → `/pm-generate-prd` →
 `/prd-review` → `/designer-prd-to-ux` → `/ux-to-implementation-plan` → the executor
 agent builds it → fill in a brief in `docs/prototypes/` → `/preflight` before the
 pull request.
